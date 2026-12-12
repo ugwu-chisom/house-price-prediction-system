@@ -142,7 +142,10 @@ Explore additional housing datasets.
 
 Aspiring AI and Machine Learning Engineer
 
-GitHub: https://github.com/ugwu-chisom
+# GitHub:
+https://github.com/ugwu-chisom
+# Repository:
+https://github.com/ugwu-chisom/house-price-prediction-system
 
 # Acknowledgements
 This project was developed as part of the AI and Machine Learning Capstone Project for the Tech4Youth Advanced ICT Skills Training Programme, One Hope TechHub.
