@@ -1,4 +1,5 @@
 pandas
 numpy
 joblib
-scikit_learn
+scikitlearn
+streamlit
